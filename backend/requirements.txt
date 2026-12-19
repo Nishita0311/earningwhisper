@@ -10,4 +10,6 @@ ipykernel
 torch
 transformers
 scipy
+fastapi
+uvicorn
 
